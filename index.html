@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR code genrator Web</title>
+</head>
+<style>
+    body{
+        background-color: black;
+        color: rgb(247, 239, 239);
+    }
+    div{
+        /* border: 2px solid wheat; */
+        width: 50%;
+        height:500px;
+        display: flexbox;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+        justify-self: center;
+        justify-items: center;
+       
+
+    }
+    p{
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    form{
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    input{
+        padding: 10px 2px;
+        width: 300px;
+        border: 2px solid white;
+        background-color: black;
+    }
+    button{
+        padding: 10px 2px;
+        width: 100px;
+        border: 2px solid white;
+    }
+</style>
+<body><div>
+    <H1>Welcome to QR generator web </H1>
+    <p>Paste any youtube vedio/ website link to generate that QR code </p>
+    <form  method="post"   action="/result"><input  name="User_input" placeholder="Enter the link"  class="User_input" type="text">
+    <button>Submit</button>
+</form></div>
+</body>
+<script>
+     let input_user=document.getElementsByClassName("User_input");
+    console.log(input_user);
+   
+</script>
+</html>
